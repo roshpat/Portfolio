@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="styles.css" />
     <script>
       (function () {
-        const t = localStorage.getItem('portfolio-theme') || 'dark';
+        const t = localStorage.getItem('portfolio-theme') || 'light';
         document.documentElement.setAttribute('data-theme', t);
       })();
     </script>
@@ -29,7 +29,7 @@
           <div class="topbar-left">
             <a class="brand" href="#home">Roshan Patel</a>
             <div class="topbar-controls">
-              <a class="resume-nav-btn" href="Roshan%20Resume%20Cat.pdf" download>
+              <a class="resume-nav-btn" href="Roshan%20Resume%208_26.docx" download>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 Resume
               </a>
@@ -124,11 +124,11 @@
                 <span class="timeline-date">May 2026 to August 2026</span>
               </div>
               <ul>
-                <li>Developed and refined system requirements for remote display screen mirroring within Connectivity NPI with emphasis on embedded architecture, real-time data transmission, and low-latency performance.</li>
-                <li>Benchmarked location and health tracking devices for fleet-wide deployment by analyzing positional accuracy, signal reliability, and performance across multiple environments.</li>
-                <li>Used Azure DevOps to manage workflows, track progress, and coordinate cross-functional deliverables during the NPI process.</li>
-                <li>Built an AI-based agent through Caterpillar Sidekick and Copilot to extract, summarize, and prioritize meeting insights, improving visibility into action items.</li>
-                <li>Contributed to a competitive 3-day D&amp;A Global Hackathon and presented data-centric technical solutions to senior leaders.</li>
+                <li>Developed and refined Remote Screen Mirroring requirements using IEEE standards, translating stakeholder feedback into clear, testable requirements for session behavior and cybersecurity considerations.</li>
+                <li>Evaluated Full Fleet telematics devices by testing GNSS, cellular, and Wi-Fi performance across normal and reduced signal conditions, comparing accuracy, consistency, reliability, and edge-case behavior.</li>
+                <li>Built an Azure DevOps framework for Full Fleet planning using epics, work items, tasks, risks, and decision categories to improve traceability across current and future project workstreams.</li>
+                <li>Tested Starlink connectivity and mesh routing configurations, investigating dynamic IP behavior, network reliability, and certificate-based authentication requirements for secure equipment communication.</li>
+                <li>Developed a VisionLink dashboard concept in React, designing configurable widgets, timeline views, reporting tools, and AI insights to consolidate jobsite performance, safety, and emissions data.</li>
               </ul>
             </article>
 
@@ -173,11 +173,25 @@
             <p class="eyebrow">Projects</p>
             <h2>Projects</h2>
             <p>
-              A selection of technical projects spanning graphics, embedded systems, and intelligent traffic analysis.
+              A selection of technical projects spanning web, graphics, embedded systems, and intelligent traffic analysis.
             </p>
           </div>
 
           <div class="project-grid">
+            <article class="project-card reveal">
+              <div class="project-meta">HTML · CSS · JS · June 2026 to July 2026</div>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                Built this portfolio in vanilla HTML, CSS, and JavaScript to present technical skills,
+                internship experience, and career interests in a professional, accessible format.
+              </p>
+              <ul>
+                <li>Hand-wrote the layout system, theming, and scroll interactions without a framework.</li>
+                <li>Implemented custom styling and navigation to improve organization and user experience.</li>
+                <li>Built a light and dark theme that persists across visits.</li>
+              </ul>
+            </article>
+
             <article class="project-card reveal">
               <div class="project-meta">C++ · March 2026 to May 2026</div>
               <h3>Ray Tracing Simulator</h3>
@@ -236,7 +250,7 @@
               <div class="cert-badge cert-badge--google">G</div>
               <div class="cert-body">
                 <span class="cert-issuer">Google</span>
-                <h3>AI Essentials</h3>
+                <h3>AI Professional Certificate</h3>
                 <p>Covers AI fundamentals, prompt engineering, responsible AI practices, and practical applications of Google AI tools in workplace settings.</p>
                 <span class="cert-tag">AI / ML</span>
               </div>
@@ -246,7 +260,7 @@
               <div class="cert-badge cert-badge--oracle">O</div>
               <div class="cert-body">
                 <span class="cert-issuer">Oracle</span>
-                <h3>Cloud Infrastructure Generative AI</h3>
+                <h3>Cloud Infrastructure (OCI) Generative AI Training</h3>
                 <p>Coursework covering Oracle Cloud Infrastructure services and the integration of generative AI capabilities in cloud environments.</p>
                 <span class="cert-tag">Cloud / AI</span>
               </div>
@@ -290,7 +304,7 @@
                 <span class="chip">Python</span>
                 <span class="chip">C</span>
                 <span class="chip">C++</span>
-                <span class="chip">Java</span>
+                <span class="chip">JavaScript</span>
                 <span class="chip">MATLAB</span>
                 <span class="chip">SystemVerilog</span>
                 <span class="chip">Assembly</span>
@@ -302,11 +316,10 @@
               <div class="chip-group">
                 <span class="chip">GitHub</span>
                 <span class="chip">Azure DevOps</span>
+                <span class="chip">React</span>
                 <span class="chip">Power BI</span>
                 <span class="chip">Linux</span>
                 <span class="chip">Excel</span>
-                <span class="chip">Pandas</span>
-                <span class="chip">Jupyter</span>
               </div>
             </article>
           </div>

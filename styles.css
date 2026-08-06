@@ -1,17 +1,18 @@
+/* Purdue brand palette: Boilermaker Gold #CFB991, Black, Steel, Aged, Railway Gray */
 :root {
-  --bg: #0f172a;
-  --bg-soft: rgba(15, 23, 42, 0.72);
+  --bg: #0d0d0d;
+  --bg-soft: rgba(18, 18, 18, 0.72);
   --surface: rgba(255, 255, 255, 0.08);
   --surface-strong: rgba(255, 255, 255, 0.14);
-  --text: #f8fafc;
-  --muted: #94a3b8;
-  --accent: #f59e0b;
-  --accent-soft: rgba(245, 158, 11, 0.18);
-  --accent2: #38bdf8;
-  --accent2-soft: rgba(56, 189, 248, 0.15);
+  --text: #f5f4f2;
+  --muted: #9d9795;
+  --accent: #cfb991;
+  --accent-soft: rgba(207, 185, 145, 0.16);
+  --accent-line: rgba(207, 185, 145, 0.4);
+  --accent-text: #cfb991;
   --border: rgba(255, 255, 255, 0.1);
-  --border-strong: rgba(255, 255, 255, 0.2);
-  --shadow: 0 24px 80px rgba(2, 6, 23, 0.5);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
 }
 
 * {
@@ -27,22 +28,7 @@ body {
   min-height: 100vh;
   font-family: "Inter", sans-serif;
   color: var(--text);
-  background:
-    radial-gradient(ellipse at 10% 0%, rgba(245, 158, 11, 0.18) 0%, transparent 45%),
-    radial-gradient(ellipse at 90% 5%, rgba(56, 189, 248, 0.13) 0%, transparent 38%),
-    radial-gradient(ellipse at 80% 95%, rgba(251, 113, 133, 0.09) 0%, transparent 40%),
-    linear-gradient(160deg, #020617 0%, #0a1128 50%, #111827 100%);
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: 36px 36px;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent 90%);
+  background: var(--bg);
 }
 
 img {
@@ -189,7 +175,7 @@ a {
 .highlight-label {
   display: inline-block;
   margin-bottom: 12px;
-  color: #fde68a;
+  color: var(--accent-text);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -202,7 +188,7 @@ a {
   padding: 8px 14px;
   border-radius: 999px;
   background: var(--accent-soft);
-  color: #fde68a;
+  color: var(--accent-text);
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -225,15 +211,12 @@ h1 {
   font-size: clamp(2.8rem, 6vw, 5.6rem);
   line-height: 0.98;
   letter-spacing: -0.05em;
-  background: linear-gradient(135deg, #f8fafc 0%, #fde68a 55%, #fb7185 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--text);
 }
 
 .hero-tagline {
   margin-bottom: 18px;
-  color: #e2e8f0;
+  color: #e6e3df;
   font-size: clamp(1.05rem, 2.2vw, 1.45rem);
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -277,8 +260,8 @@ h1 {
 }
 
 .primary {
-  background: linear-gradient(135deg, #f59e0b, #fb7185);
-  color: #111827;
+  background: var(--accent);
+  color: #000000;
 }
 
 .secondary {
@@ -287,7 +270,7 @@ h1 {
 }
 
 .primary:hover {
-  box-shadow: 0 8px 28px rgba(245, 158, 11, 0.35);
+  box-shadow: 0 8px 28px rgba(207, 185, 145, 0.3);
 }
 
 .section {
@@ -309,7 +292,7 @@ h1 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
   gap: 18px;
 }
 
@@ -376,7 +359,7 @@ h1 {
 
 .project-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(245, 158, 11, 0.3);
+  border-color: var(--accent-line);
   background: rgba(255, 255, 255, 0.09);
 }
 
@@ -386,7 +369,7 @@ h1 {
   padding: 6px 10px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
-  color: #fde68a;
+  color: var(--accent-text);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -415,7 +398,7 @@ h1 {
   border: 1px solid var(--border);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.07);
-  color: #f8fafc;
+  color: var(--text);
   font-size: 0.9rem;
   font-weight: 600;
   transition: background 180ms ease, border-color 180ms ease;
@@ -446,7 +429,7 @@ h1 {
   width: fit-content;
   font-size: 1rem;
   font-weight: 600;
-  color: #f8fafc;
+  color: var(--text);
 }
 
 .resume-nav-btn {
@@ -500,7 +483,7 @@ h1 {
 
 .cert-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(245, 158, 11, 0.3);
+  border-color: var(--accent-line);
   background: rgba(255, 255, 255, 0.09);
 }
 
@@ -517,17 +500,17 @@ h1 {
 }
 
 .cert-badge--google {
-  background: linear-gradient(135deg, #4285f4 0%, #34a853 100%);
+  background: #4285f4;
   color: #fff;
 }
 
 .cert-badge--oracle {
-  background: linear-gradient(135deg, #c74634 0%, #f06122 100%);
+  background: #c74634;
   color: #fff;
 }
 
 .cert-badge--anthropic {
-  background: linear-gradient(135deg, #c9a96e 0%, #d4956a 100%);
+  background: #c9a96e;
   color: #1a1108;
 }
 
@@ -539,7 +522,7 @@ h1 {
 .cert-issuer {
   display: block;
   margin-bottom: 4px;
-  color: #fde68a;
+  color: var(--accent-text);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -564,7 +547,7 @@ h1 {
   padding: 4px 11px;
   border-radius: 999px;
   background: var(--accent-soft);
-  color: #fde68a;
+  color: var(--accent-text);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -621,28 +604,21 @@ h1 {
 
 /* ── Light mode ─────────────────────────────────── */
 [data-theme="light"] {
-  --bg: #f1f5f9;
-  --bg-soft: rgba(255, 255, 255, 0.8);
-  --text: #0f172a;
-  --muted: #475569;
-  --accent: #d97706;
-  --accent-soft: rgba(217, 119, 6, 0.12);
-  --accent2: #0284c7;
+  --bg: #f2f0ed;
+  --bg-soft: rgba(255, 255, 255, 0.82);
+  --text: #000000;
+  --muted: #555960;
+  --accent: #cfb991;
+  --accent-soft: rgba(142, 111, 62, 0.12);
+  --accent-line: rgba(142, 111, 62, 0.35);
+  --accent-text: #8e6f3e;
   --border: rgba(0, 0, 0, 0.09);
   --border-strong: rgba(0, 0, 0, 0.18);
   --shadow: 0 24px 80px rgba(0, 0, 0, 0.1);
 }
 
 [data-theme="light"] body {
-  background:
-    radial-gradient(ellipse at 10% 0%, rgba(245, 158, 11, 0.08) 0%, transparent 45%),
-    radial-gradient(ellipse at 90% 5%, rgba(14, 165, 233, 0.07) 0%, transparent 38%),
-    linear-gradient(160deg, #dde3ec 0%, #eef2f7 50%, #f8fafc 100%);
-}
-
-[data-theme="light"] body::before {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background: var(--bg);
 }
 
 [data-theme="light"] .hero,
@@ -663,34 +639,31 @@ h1 {
 }
 
 [data-theme="light"] .hero-name {
-  background: linear-gradient(135deg, #1e293b 0%, #d97706 55%, #e11d48 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--text);
 }
 
 [data-theme="light"] .hero-tagline {
-  color: #334155;
+  color: #33373d;
 }
 
 [data-theme="light"] .eyebrow {
-  color: #92400e;
-  background: rgba(217, 119, 6, 0.12);
+  color: var(--accent-text);
+  background: var(--accent-soft);
 }
 
 [data-theme="light"] .highlight-label,
 [data-theme="light"] .cert-issuer,
 [data-theme="light"] .project-meta {
-  color: #92400e;
+  color: var(--accent-text);
 }
 
 [data-theme="light"] .cert-tag {
-  color: #92400e;
-  background: rgba(217, 119, 6, 0.12);
+  color: var(--accent);
+  background: var(--accent-soft);
 }
 
 [data-theme="light"] .chip {
-  color: #1e293b;
+  color: #000000;
   background: rgba(0, 0, 0, 0.05);
   border-color: rgba(0, 0, 0, 0.1);
 }
@@ -701,12 +674,12 @@ h1 {
 }
 
 [data-theme="light"] .contact-card a {
-  color: #0f172a;
+  color: #000000;
 }
 
 [data-theme="light"] .topbar-links a:hover,
 [data-theme="light"] .brand:hover {
-  color: #0f172a;
+  color: #000000;
 }
 
 [data-theme="light"] .timeline-item:hover {
@@ -715,17 +688,17 @@ h1 {
 
 [data-theme="light"] .project-card:hover {
   background: rgba(255, 255, 255, 0.95);
-  border-color: rgba(217, 119, 6, 0.3);
+  border-color: var(--accent-line);
 }
 
 [data-theme="light"] .cert-card:hover {
   background: rgba(255, 255, 255, 0.95);
-  border-color: rgba(217, 119, 6, 0.3);
+  border-color: var(--accent-line);
 }
 
 [data-theme="light"] .theme-toggle {
   background: rgba(0, 0, 0, 0.05);
-  color: #0f172a;
+  color: #000000;
 }
 
 [data-theme="light"] .theme-toggle:hover {
