@@ -292,8 +292,17 @@ h1 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
+}
+
+.featured-projects .project-card {
+  border-color: var(--accent-line);
+}
+
+.project-group-heading {
+  margin: 28px 0 14px;
+  font-size: 1.15rem;
 }
 
 .info-grid {
@@ -304,7 +313,7 @@ h1 {
 
 .skills-layout {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -387,6 +396,11 @@ h1 {
   color: var(--muted);
 }
 
+.project-card li + li,
+.timeline-item li + li {
+  margin-top: 8px;
+}
+
 .chip-group {
   display: flex;
   flex-wrap: wrap;
@@ -427,6 +441,7 @@ h1 {
 
 .contact-card a {
   width: fit-content;
+  overflow-wrap: anywhere;
   font-size: 1rem;
   font-weight: 600;
   color: var(--text);
@@ -709,14 +724,24 @@ h1 {
 [data-theme="light"] .icon-moon { display: block; }
 
 .reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 600ms ease, transform 600ms ease;
+  opacity: 1;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+@media (prefers-reduced-motion: no-preference) {
+  .reveal.is-visible {
+    animation: reveal-in 450ms ease-out;
+  }
+
+  @keyframes reveal-in {
+    from { transform: translateY(10px); }
+    to { transform: translateY(0); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 @media (max-width: 900px) {
