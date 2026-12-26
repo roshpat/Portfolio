@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Roshan Patel Portfolio</title>
+    <title>Roshan Patel | Computer Engineering at Purdue</title>
     <meta
       name="description"
-      content="Roshan Patel portfolio showcasing engineering experience, technical projects, education, and contact information."
+      content="Explore Roshan Patel’s work on fleet connectivity at Caterpillar, collaborative trip planning, and AI-assisted SEC disclosures. Purdue Computer Engineering, May 2027."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=202612" />
     <script>
       (function () {
         const t = localStorage.getItem('portfolio-theme') || 'light';
@@ -29,7 +29,7 @@
           <div class="topbar-left">
             <a class="brand" href="#home">Roshan Patel</a>
             <div class="topbar-controls">
-              <a class="resume-nav-btn" href="Roshan-Patel-Resume.pdf" download="Roshan-Patel-Resume.pdf">
+              <a class="resume-nav-btn" href="Roshan-Patel-Resume.pdf?v=202612" download="Roshan-Patel-Resume.pdf">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                 Resume
               </a>
@@ -40,9 +40,9 @@
             </div>
           </div>
           <div class="topbar-links">
-            <a href="#about">About</a>
-            <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#about">About</a>
             <a href="#certificates">Certificates</a>
             <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
@@ -50,15 +50,11 @@
         </nav>
 
         <section class="hero-content" id="home">
-          <p class="eyebrow">Computer Engineering Student</p>
+          <p class="eyebrow">Purdue University · May 2027</p>
           <h1 class="hero-name">Roshan Patel</h1>
-          <p class="hero-tagline">Software, embedded systems, AI, and data analytics.</p>
-          <p class="bio">
-            I am a Purdue Computer Engineering student focused on software engineering,
-            AI and ML, embedded systems, and data analytics. My work spans fleet connectivity,
-            data-driven operations, real-time embedded systems, and full-stack applications
-            with AI-assisted features.
-          </p>
+          <p class="hero-tagline">Computer engineering student building software for teams and connected devices.</p>
+          <p class="bio">At Caterpillar, I tested how equipment stays connected when signals weaken. Now I’m building tools that help groups plan trips and security teams prepare SEC filings.</p>
+          <p class="availability">Available for full-time roles starting summer 2027</p>
           <div class="hero-actions">
             <a class="button primary" href="#projects">View Projects</a>
             <a class="button secondary" href="#contact">Get In Touch</a>
@@ -71,10 +67,161 @@
       </header>
 
       <main>
+        <section class="section" id="projects">
+          <div class="section-heading">
+            <h2>Projects</h2>
+          </div>
+
+          <div class="project-grid featured-projects">
+            <article class="project-card reveal">
+              <div class="project-visual"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg></div>
+              <div class="project-meta">August 2026 to Present</div>
+              <h3>Quorum</h3>
+              <p>An AI-assisted group travel planner that filters destinations by budget and availability, then ranks them by shared interests.</p>
+              <ul>
+                <li>Built the planner with React and Fastify and synced concurrent edits for 2 to 10 users with Socket.IO.</li>
+                <li>Prototyped a Claude API travel assistant with five SQLite-backed tools and 30 offline tests. Integrated Google Maps and Places for destination search.</li>
+              </ul>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-visual"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10zM9 12l2 2 4-4"/></svg></div>
+              <div class="project-meta">August 2026 to Present</div>
+              <h3>SEC Cybersecurity Disclosure Tracer</h3>
+              <p>A workflow for tracking cybersecurity incidents and preparing SEC disclosures.</p>
+              <ul>
+                <li>Used FastAPI and PostgreSQL to ingest incident data, enforce workflow transitions, and calculate filing deadlines.</li>
+                <li>Integrated Gemini to draft disclosures with citations to incident evidence. Passed all 184 integration tests against a partner system, covering roles, deadlines, and draft handling.</li>
+              </ul>
+              <a class="source-link" href="https://github.com/roshpat/ece30861-team10-tracer">View source on GitHub ↗</a>
+            </article>
+          </div>
+
+          <h3 class="project-group-heading">More projects</h3>
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <div class="project-meta">July 2026 to August 2026</div>
+              <h3>Job Application Tracker</h3>
+              <p>
+                Built an interactive recruiting dashboard that centralizes applications across
+                companies, roles, locations, and every stage of the hiring process.
+              </p>
+              <ul>
+                <li>Built the dashboard with Next.js and TypeScript, aggregating 1,200+ openings from four or more APIs with personalized match scores, salary and growth data, and filters for role, company, location, and skills.</li>
+                <li>Stored saved jobs, application details, and status updates in SQLite and summarized recruiting progress in the dashboard. Supported 10+ deployments with separate local databases.</li>
+              </ul>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-meta">C++ · March 2026 to May 2026</div>
+              <h3>Ray Tracing Simulator</h3>
+              <p>
+                Developed a C++ ray tracing engine with recursive rendering for lighting,
+                reflections, and shadows using geometric intersection algorithms to generate 3D scenes.
+              </p>
+              <ul>
+                <li>Implemented recursive rendering for lighting, reflections, and shadows using geometric intersection algorithms to compute ray-object interactions.</li>
+                <li>Designed and optimized the rendering pipeline to support multiple light sources and shading models while improving computational efficiency and overall rendering performance.</li>
+              </ul>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-meta">C · STM32 · February 2025 to May 2025</div>
+              <h3>Brick Breaker on STM32 Microcontroller</h3>
+              <p>
+                Built a gesture-driven game in C on an STM32 microcontroller with real-time graphics,
+                collision logic, audio feedback, and persistent high score storage.
+              </p>
+              <ul>
+                <li>Programmed gesture-based paddle movement, ball physics, collision detection, scoring logic, and dynamic state transitions to create an interactive, responsive experience.</li>
+                <li>Built real-time graphics on a TFT LCD, integrated motion-based input, added audio feedback, and implemented persistent high score storage across power cycles.</li>
+              </ul>
+              <a class="source-link" href="https://github.com/roshpat/ECE362_Project_BallBreaker">View source on GitHub ↗</a>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-meta">MATLAB · IoT · January 2024 to May 2024</div>
+              <h3>Traffic Light Optimization Sensors</h3>
+              <p>
+                Modeled adaptive traffic light behavior for Purdue intersections by combining sensor input,
+                pedestrian detection, and traffic data analysis.
+              </p>
+              <ul>
+                <li>Integrated sensor data with adaptive traffic light controls at key Purdue intersections, including Stadium Avenue and Northwestern Avenue.</li>
+                <li>Programmed IoT sensor data processing in MATLAB across 500+ traffic data points to optimize traffic flow and project a 25% reduction in accidents through priority crossing signals.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="experience">
+          <div class="section-heading">
+            <p class="eyebrow">Experience</p>
+            <h2>Internships and mentoring</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-header">
+                <div class="timeline-title">
+                  <span class="experience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h4l3-7 4 4 4-8h3M3 3v18h18"/></svg></span>
+                  <div>
+                    <h3>Digital &amp; Analytics Intern</h3>
+                    <p class="timeline-company">Caterpillar · Peoria, Illinois</p>
+                  </div>
+                </div>
+                <span class="timeline-date">May 2026 to August 2026</span>
+              </div>
+              <ul>
+                <li>Developed and refined Remote Screen Mirroring requirements using IEEE standards, translating stakeholder feedback into clear, testable requirements for session behavior and cybersecurity considerations.</li>
+                <li>Evaluated five PL143 telematics devices for Full Fleet by testing GNSS, cellular, and Wi-Fi performance across normal and reduced signal conditions, comparing accuracy, consistency, reliability, and edge-case behavior.</li>
+                <li>Built an Azure DevOps framework for Full Fleet planning using epics, work items, tasks, risks, and decision categories to improve traceability and shorten progress meetings with managers by 15 minutes.</li>
+                <li>Tested Starlink connectivity and mesh routing configurations, investigating dynamic IP behavior, network reliability, and certificate-based authentication requirements for secure equipment communication.</li>
+                <li>Developed a VisionLink dashboard in React with configurable widgets, timeline views, reporting tools, and AI-driven insights to consolidate jobsite performance, safety, and emissions data.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-header">
+                <div class="timeline-title">
+                  <span class="experience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10M7.5 5l9 4"/></svg></span>
+                  <div>
+                    <h3>Operations Intern</h3>
+                    <p class="timeline-company">Radial Inc. · Brownsburg, Indiana</p>
+                  </div>
+                </div>
+                <span class="timeline-date">May 2025 to August 2025</span>
+              </div>
+              <ul>
+                <li>Analyzed 10,000+ operational, inventory, and shipping records using Microsoft Excel to identify logistical bottlenecks, track performance trends, and support continuous process improvement initiatives.</li>
+                <li>Coordinated 100+ inter-warehouse product transfers and conducted inventory quality audits for Calvin Klein, ensuring accurate product movement, inventory records, and brand compliance.</li>
+                <li>Supported order fulfillment and outbound logistics for White Fox by monitoring shipment data, identifying fulfillment issues, and collaborating across teams to improve delivery accuracy and customer satisfaction.</li>
+              </ul>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-header">
+                <div class="timeline-title">
+                  <span class="experience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6c3.5 2.7 8.5 2.7 12 0v-6M22 9v6"/></svg></span>
+                  <div>
+                    <h3>AB7G Mentor</h3>
+                    <p class="timeline-company">Purdue University · West Lafayette, Indiana</p>
+                  </div>
+                </div>
+                <span class="timeline-date">August 2023 to May 2025</span>
+              </div>
+              <ul>
+                <li>Mentored 20+ students in the Algebra Before 7th Grade program to support academic development and goals.</li>
+                <li>Adjusted lessons to each student’s progress and shared updates with other mentors.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
         <section class="section" id="about">
           <div class="section-heading">
             <p class="eyebrow">About</p>
-            <h2>Background &amp; Education</h2>
+            <h2>Education</h2>
           </div>
 
           <div class="info-grid">
@@ -111,183 +258,10 @@
           </div>
         </section>
 
-        <section class="section" id="experience">
-          <div class="section-heading">
-            <p class="eyebrow">Experience</p>
-            <h2>Professional experience across analytics, operations, and mentoring.</h2>
-            <p>
-              I have worked across enterprise engineering, logistics operations, and student mentorship,
-              with a focus on measurable improvement and cross-functional collaboration.
-            </p>
-          </div>
-
-          <div class="timeline">
-            <article class="timeline-item reveal">
-              <div class="timeline-header">
-                <div class="timeline-title">
-                  <span class="experience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h4l3-7 4 4 4-8h3M3 3v18h18"/></svg></span>
-                  <div>
-                    <h3>Digital &amp; Analytics Intern</h3>
-                    <p class="timeline-company">Caterpillar · Peoria, Illinois</p>
-                  </div>
-                </div>
-                <span class="timeline-date">May 2026 to August 2026</span>
-              </div>
-              <ul>
-                <li>Developed and refined Remote Screen Mirroring requirements using IEEE standards, translating stakeholder feedback into clear, testable requirements for session behavior and cybersecurity considerations.</li>
-                <li>Evaluated five PL143 telematics devices for Full Fleet by testing GNSS, cellular, and Wi-Fi performance across normal and reduced signal conditions, comparing accuracy, consistency, reliability, and edge-case behavior.</li>
-                <li>Built an Azure DevOps framework for Full Fleet planning using epics, work items, tasks, risks, and decision categories to improve traceability and shorten progress meetings with managers by 15 minutes.</li>
-                <li>Tested Starlink connectivity and mesh routing configurations, investigating dynamic IP behavior, network reliability, and certificate-based authentication requirements for secure equipment communication.</li>
-                <li>Developed a VisionLink dashboard concept in React with configurable widgets, timeline views, reporting tools, and AI-driven insights to consolidate jobsite performance, safety, and emissions data.</li>
-              </ul>
-            </article>
-
-            <article class="timeline-item reveal">
-              <div class="timeline-header">
-                <div class="timeline-title">
-                  <span class="experience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10M7.5 5l9 4"/></svg></span>
-                  <div>
-                    <h3>Operations Intern</h3>
-                    <p class="timeline-company">Radial Inc. · Brownsburg, Indiana</p>
-                  </div>
-                </div>
-                <span class="timeline-date">May 2025 to August 2025</span>
-              </div>
-              <ul>
-                <li>Analyzed 10,000+ operational, inventory, and shipping records using Microsoft Excel to identify logistical bottlenecks, track performance trends, and support continuous process improvement initiatives.</li>
-                <li>Coordinated 100+ inter-warehouse product transfers and conducted inventory quality audits for Calvin Klein, ensuring accurate product movement, inventory records, and brand compliance.</li>
-                <li>Supported order fulfillment and outbound logistics for White Fox by monitoring shipment data, identifying fulfillment issues, and collaborating across teams to improve delivery accuracy and customer satisfaction.</li>
-              </ul>
-            </article>
-
-            <article class="timeline-item reveal">
-              <div class="timeline-header">
-                <div class="timeline-title">
-                  <span class="experience-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6c3.5 2.7 8.5 2.7 12 0v-6M22 9v6"/></svg></span>
-                  <div>
-                    <h3>AB7G Mentor</h3>
-                    <p class="timeline-company">Purdue University · West Lafayette, Indiana</p>
-                  </div>
-                </div>
-                <span class="timeline-date">August 2023 to May 2025</span>
-              </div>
-              <ul>
-                <li>Mentored 20+ students in the Algebra Before 7th Grade program to support academic development and goals.</li>
-                <li>Utilized data-driven insights to personalize student curricula and collaborated with mentors to track progress.</li>
-              </ul>
-            </article>
-          </div>
-        </section>
-
-        <section class="section" id="projects">
-          <div class="section-heading">
-            <h2>Projects</h2>
-            <p>
-              Full-stack applications, AI-assisted workflows, computer graphics, embedded systems, and traffic analysis.
-            </p>
-          </div>
-
-          <div class="project-grid featured-projects">
-            <article class="project-card reveal">
-              <div class="project-visual"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg></div>
-              <div class="project-meta">August 2026 to Present</div>
-              <h3>Quorum</h3>
-              <p>An AI-assisted group travel planner that filters destinations by budget and availability, then ranks them by shared interests.</p>
-              <ul>
-                <li>Built the planner with React and Fastify and synced concurrent edits for 2 to 10 users with Socket.IO.</li>
-                <li>Prototyped a Claude API travel assistant with five SQLite-backed tools and 30 offline tests. Integrated Google Maps and Places for destination search.</li>
-              </ul>
-            </article>
-
-            <article class="project-card reveal">
-              <div class="project-visual"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10zM9 12l2 2 4-4"/></svg></div>
-              <div class="project-meta">August 2026 to Present</div>
-              <h3>SEC Cybersecurity Disclosure Tracer</h3>
-              <p>A workflow for tracking cybersecurity incidents and preparing SEC disclosures.</p>
-              <ul>
-                <li>Used FastAPI and PostgreSQL to ingest incident data, enforce workflow transitions, and calculate filing deadlines.</li>
-                <li>Integrated Gemini to draft disclosures with citations to incident evidence. Passed all 184 integration tests against a partner system, covering roles, deadlines, and draft handling.</li>
-              </ul>
-            </article>
-          </div>
-
-          <h3 class="project-group-heading">More projects</h3>
-          <div class="project-grid">
-            <article class="project-card reveal">
-              <div class="project-meta">July 2026 to August 2026</div>
-              <h3>Job Application Tracker</h3>
-              <p>
-                Built an interactive recruiting dashboard that centralizes applications across
-                companies, roles, locations, and every stage of the hiring process.
-              </p>
-              <ul>
-                <li>Built the dashboard with Next.js and TypeScript, aggregating 1,200+ openings from four or more APIs with personalized match scores, salary and growth data, and search and filters.</li>
-                <li>Stored saved jobs, application details, and status updates in SQLite and summarized recruiting progress in the dashboard. Supported 10+ deployments with separate local databases.</li>
-              </ul>
-            </article>
-
-            <article class="project-card reveal">
-              <div class="project-meta">HTML · CSS · JS · June 2026 to July 2026</div>
-              <h3>Personal Portfolio Website</h3>
-              <p>
-                Built this portfolio in vanilla HTML, CSS, and JavaScript to present technical skills,
-                internship experience, and career interests in a professional, accessible format.
-              </p>
-              <ul>
-                <li>Hand-wrote the layout system, theming, and scroll interactions without a framework.</li>
-                <li>Implemented custom styling and navigation to improve organization and user experience.</li>
-                <li>Built a light and dark theme that persists across visits.</li>
-              </ul>
-            </article>
-
-            <article class="project-card reveal">
-              <div class="project-meta">C++ · March 2026 to May 2026</div>
-              <h3>Ray Tracing Simulator</h3>
-              <p>
-                Developed a C++ ray tracing engine with recursive rendering for lighting,
-                reflections, and shadows using geometric intersection algorithms to generate 3D scenes.
-              </p>
-              <ul>
-                <li>Implemented recursive rendering for lighting, reflections, and shadows using geometric intersection algorithms to compute ray-object interactions.</li>
-                <li>Designed and optimized the rendering pipeline to support multiple light sources and shading models while improving computational efficiency and overall rendering performance.</li>
-              </ul>
-            </article>
-
-            <article class="project-card reveal">
-              <div class="project-meta">C · STM32 · February 2025 to May 2025</div>
-              <h3>Brick Breaker on STM32 Microcontroller</h3>
-              <p>
-                Built a gesture-driven game in C on an STM32 microcontroller with real-time graphics,
-                collision logic, audio feedback, and persistent high score storage.
-              </p>
-              <ul>
-                <li>Programmed gesture-based paddle movement, ball physics, collision detection, scoring logic, and dynamic state transitions to create an interactive, responsive experience.</li>
-                <li>Built real-time graphics on a TFT LCD, integrated motion-based input, added audio feedback, and implemented persistent high score storage across power cycles.</li>
-              </ul>
-            </article>
-
-            <article class="project-card reveal">
-              <div class="project-meta">MATLAB · IoT · January 2024 to May 2024</div>
-              <h3>Traffic Light Optimization Sensors</h3>
-              <p>
-                Modeled adaptive traffic light behavior for Purdue intersections by combining sensor input,
-                pedestrian detection, and traffic data analysis.
-              </p>
-              <ul>
-                <li>Integrated sensor data with adaptive traffic light controls at key Purdue intersections, including Stadium Avenue and Northwestern Avenue.</li>
-                <li>Programmed IoT sensor data processing in MATLAB across 500+ traffic data points to optimize traffic flow and project a 25% reduction in accidents through priority crossing signals.</li>
-              </ul>
-            </article>
-          </div>
-        </section>
-
         <section class="section" id="certificates">
           <div class="section-heading">
             <p class="eyebrow">Certificates</p>
-            <h2>Certifications and professional credentials.</h2>
-            <p>
-              Industry-recognized credentials in AI, cloud computing, and software development.
-            </p>
+            <h2>AI training and certifications</h2>
           </div>
 
           <div class="cert-grid">
@@ -336,10 +310,7 @@
         <section class="section" id="skills">
           <div class="section-heading">
             <p class="eyebrow">Skills</p>
-            <h2>Tools and technologies I work with.</h2>
-            <p>
-              Languages, tools, and platforms I use across software, embedded systems, and data engineering.
-            </p>
+            <h2>Technical skills</h2>
           </div>
 
           <div class="skills-layout">
